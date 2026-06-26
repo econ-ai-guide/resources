@@ -8,7 +8,7 @@ A community-maintained collection of resources for economists applying microecon
 
 Contributions are welcome. If you know of a resource that should be listed here, please [open an issue](https://github.com/econ-ai-guide/resources/issues) or submit a pull request.
 
-> This guide grew out of [Kireyev and Maura-Rivero (2026), "From Microeconomics to AI Research: A Guide for Economists"](https://arxiv.org/) (arXiv link forthcoming).
+> This guide grew out of [Kireyev and Maura-Rivero (2026), "From Microeconomics to AI Research: A Guide for Economists"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6948398).
 
 ---
 
